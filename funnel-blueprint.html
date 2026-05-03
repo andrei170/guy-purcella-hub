@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funnel Blueprint · For Guy · AG1</title>
+<meta name="description" content="Funnel Blueprint - built for Guy Purcella by AG1 Consulting.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Funnel Blueprint · For Guy">
+<meta property="og:description" content="Part of the funnel audit + less-than-7-day install plan built for That Kilted Guy by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script defer data-domain="andrei170.github.io" src="https://plausible.io/js/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For Guy · AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Architecture</span>
+    <h1>Funnel Blueprint - That Kilted Guy</h1>
+  </header>
+
+  
+<p><strong>Use:</strong> Architecture for the unified funnel. Maps every touch from a YouTube viewer to a paying Drywall Operator Mentorship member, and every cross-sell between Drywall Academy + Toolfuze + Mentorship.</p>
+<hr />
+<h2>Funnel diagram</h2>
+<pre><code>                              YouTube (320K subs)
+                                    |
+                                    v
+                       ----------------------------
+                       |                          |
+                       v                          v
+                 Long-form CTAs           IG / TikTok (vertical engine)
+                       |                          |
+                       v                          v
+            -------------------------------------------------
+                                |
+                                v
+                   thatkiltedguy.com landing
+                                |
+                                v
+              &quot;Drywall Repair Diagnostic&quot; (12-question quiz)
+                                |
+                                v
+                        Email captured
+                                |
+                                v
+              Segmented nurture (4-touch quiz-result)
+                                |
+              ------------------+------------------
+              |                 |                 |
+              v                 v                 v
+       Drywall Academy     Toolfuze         Mentorship
+        ($7.95-$300+)    ($17-$40+)         ($24/mo)
+              |                 |                 |
+              v                 v                 v
+     Course-completion    Post-purchase    Members feed +
+     sequence (3-touch)   sequence (4-touch)   monthly call
+              |                 |                 |
+              v                 v                 v
+       Cross-sell to       Cross-sell to     Mentorship
+       Toolfuze            Drywall Academy   upsell pool
+              |                 |                 |
+              ------------------+------------------
+                                |
+                                v
+              Higher-tier Mentorship ($5K-$25K)
+                       (post-Year-1 ceiling)
+</code></pre>
+<hr />
+<h2>Phase mapping</h2>
+<h3>Phase 1 - Days 1-3 - Capture and segment</h3>
+<p>Goal: every YouTube viewer who lands on thatkiltedguy.com has a path to email opt-in within 30 seconds.</p>
+<ul>
+<li>"Drywall Repair Diagnostic" 12-question quiz on ScoreApp or Typeform</li>
+<li>Quiz returns 0-100 score plus segmented action plan + Toolfuze tool recommendation + Drywall Academy module recommendation</li>
+<li>Email captured at end of quiz, segmented by: "DIY-homeowner", "apprentice", "contractor"</li>
+<li>thatkiltedguy.com hero CTA updated - quiz becomes primary path above the existing free-videos / store / academy links</li>
+<li>4-touch quiz-result nurture sequence (segmented by score band) wired into Beehiiv or ConvertKit</li>
+</ul>
+<h3>Phase 2 - Days 4-7 - Course + Tools + Mentorship landing pages connected</h3>
+<p>Goal: every email subscriber and every YouTube CTA-clicker lands on a single offer page that explains all three layers.</p>
+<ul>
+<li>"Drywall Operator Mentorship + Toolfuze + Drywall Academy" landing page deployed (HTML, mobile-responsive)</li>
+<li>VSL embedded - day-1 placeholder is the existing YouTube "Drywall Mudding Tips for Beginners #1" clip until the custom 90-second VSL ships</li>
+<li>Three offer blocks: Mentorship (primary CTA, $24/mo), Drywall Academy (existing Thinkific link), Toolfuze (existing store link)</li>
+<li>Typeform application live for higher-tier Mentorship intake (4-minute form)</li>
+<li>Stripe + Skool wired - Mentorship enrolment flow tested end-to-end</li>
+<li>Brand colours locked to your palette (kilt-themed - tartan accents, navy/black/cream consistent with thatkiltedguy.com)</li>
+</ul>
+<h3>Phase 3 - Post-install - Cross-sell automations</h3>
+<p>Goal: every customer of one offer becomes a candidate for the other two.</p>
+<ul>
+<li>Toolfuze post-purchase sequence (4 emails over 14 days) - surfaces matched Drywall Academy module + invites to Mentorship community</li>
+<li>Drywall Academy course-completion sequence (3 emails over 10 days) - surfaces matched Toolfuze tool + invites to Mentorship community</li>
+<li>Mentorship onboarding sequence (3 emails over 7 days) - surfaces member-only Toolfuze discount + Drywall Academy early-access modules</li>
+<li>"Bundle and save" offer - 3-month Mentorship trial included with any Toolfuze bundle over $60 or any Drywall Academy paid course</li>
+</ul>
+<h3>Phase 4 - Post-install - Recurring layer fully live</h3>
+<p>Goal: 320K-subscriber audience has a Guy-owned recurring tier they can anchor to.</p>
+<ul>
+<li>Drywall Operator Mentorship community on Skool or Circle - $24/mo or $247/yr</li>
+<li>Monthly live Q&amp;A with Guy (60-90 min, recorded for the vault)</li>
+<li>Member-only Toolfuze discount code (10-15%)</li>
+<li>Member-only craft deep-dives (1-2 per month, evergreen for the vault)</li>
+<li>Early access to new Drywall Academy modules</li>
+<li>Private community feed for members posting jobs / asking craft questions</li>
+</ul>
+<h3>Phase 5 - Post-Year-1 - Higher-tier Mentorship ceiling layer</h3>
+<p>Goal: 3-7% of the Members tier converts up to a $5K-$25K Mentorship intake.</p>
+<ul>
+<li>Application-only intake from the Members pool</li>
+<li>10-25 mentees per year at $5K-$15K each</li>
+<li>Live cohort + 1:1 craft review + business-of-the-trade modules (bidding, crew, YouTube channel build, course launch for finishers wanting to teach)</li>
+<li>Reserved for drywall contractors who want to launch their own YouTube or scale a crew - not pitched as the headline offer</li>
+</ul>
+<hr />
+<h2>Tech stack</h2>
+<table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Tool</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Email + automation</td>
+<td>Beehiiv (preferred) or ConvertKit</td>
+<td>Newsletter monetisation features (Beehiiv) or Thinkific integration (ConvertKit). Pick one in week 1.</td>
+</tr>
+<tr>
+<td>Quiz / scorecard</td>
+<td>ScoreApp or Typeform</td>
+<td>ScoreApp wins on segmentation; Typeform wins on aesthetic. Either works.</td>
+</tr>
+<tr>
+<td>Course platform</td>
+<td>Drywall Academy on Thinkific (existing)</td>
+<td>Already live, do not move it</td>
+</tr>
+<tr>
+<td>Ecommerce</td>
+<td>Toolfuze on Shopify or WooCommerce (existing)</td>
+<td>Already live, do not move it</td>
+</tr>
+<tr>
+<td>Community / mentorship</td>
+<td>Skool (preferred) or Circle</td>
+<td>Skool wins for trades-DIY audience UX simplicity</td>
+</tr>
+<tr>
+<td>Landing pages</td>
+<td>Static HTML on GitHub Pages or Webflow</td>
+<td>Hub + landing page deployed in week 1 of install</td>
+</tr>
+<tr>
+<td>Analytics</td>
+<td>Plausible (privacy-first) + GA4</td>
+<td>Plausible for clean dashboards, GA4 for ads</td>
+</tr>
+<tr>
+<td>Ads (Phase 5)</td>
+<td>Meta Ads + YouTube TrueView</td>
+<td>Repurpose top-performing organic IG / TikTok reels as paid creative</td>
+</tr>
+<tr>
+<td>Payments</td>
+<td>Stripe (Mentorship) + existing Toolfuze checkout + existing Thinkific checkout</td>
+<td>Three checkout flows, one customer record via shared email</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Integration points</h2>
+<p>The unified funnel works because three separate platforms (Thinkific, Toolfuze, Skool) share a single email-list source-of-truth.</p>
+<h3>Email-list source-of-truth</h3>
+<ul>
+<li>Beehiiv or ConvertKit holds the master list</li>
+<li>Tags applied: "course-buyer", "tool-buyer", "members-tier", "youtube-only", "diagnostic-only", "diy-homeowner", "apprentice", "contractor"</li>
+<li>Webhooks from Thinkific, Toolfuze, Skool fire on purchase / enrolment / cancellation - tags update automatically</li>
+<li>Re-engagement sequences trigger off tag changes (e.g., "course-buyer + no-tool-buy-in-30-days" -&gt; Toolfuze cross-sell sequence)</li>
+</ul>
+<h3>Member-only Toolfuze discount</h3>
+<ul>
+<li>Skool member tag fires a discount-code-generation webhook</li>
+<li>Code is unique per member, expires on Mentorship cancellation</li>
+<li>Toolfuze checkout validates the code against the active Skool member list</li>
+</ul>
+<h3>Drywall Academy early access for members</h3>
+<ul>
+<li>Mentorship onboarding webhook adds member to "early-access" Thinkific group</li>
+<li>Group sees new modules 14 days before public release</li>
+<li>Re-validation runs monthly - cancellations lose access</li>
+</ul>
+<hr />
+<h2>Funnel KPIs</h2>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Day 30 target</th>
+<th>Day 90 target</th>
+<th>Day 180 target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Email list size</td>
+<td>5-8K</td>
+<td>15-25K</td>
+<td>30-50K</td>
+</tr>
+<tr>
+<td>Diagnostic completion rate</td>
+<td>50-65%</td>
+<td>60-70%</td>
+<td>60-70%</td>
+</tr>
+<tr>
+<td>IG follower count</td>
+<td>18-22K</td>
+<td>35-50K</td>
+<td>50-80K</td>
+</tr>
+<tr>
+<td>Mentorship members</td>
+<td>100-200</td>
+<td>400-700</td>
+<td>800-1,500</td>
+</tr>
+<tr>
+<td>Toolfuze monthly revenue</td>
+<td>+20-40% vs baseline</td>
+<td>+60-100% vs baseline</td>
+<td>+100-200% vs baseline</td>
+</tr>
+<tr>
+<td>Drywall Academy monthly enrolment</td>
+<td>+20-40% vs baseline</td>
+<td>+60-100% vs baseline</td>
+<td>+100-180% vs baseline</td>
+</tr>
+<tr>
+<td>Newsletter open rate</td>
+<td>35-45%</td>
+<td>38-48%</td>
+<td>38-50%</td>
+</tr>
+<tr>
+<td>Newsletter click rate</td>
+<td>4-7%</td>
+<td>5-9%</td>
+<td>6-10%</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>What does not change</h2>
+<ul>
+<li>YouTube cadence and editorial - top-of-funnel volume engine stays as-is</li>
+<li>Drywall Academy course library - existing courses on Thinkific stay where they are, the funnel just routes traffic to them more efficiently</li>
+<li>Toolfuze product line and manufacturing - existing workshop, existing 3D-printer, existing fulfilment stays as-is</li>
+<li>Patreon and YouTube Memberships - keep them running, do not displace them. The Drywall Operator Mentorship is the new flagship recurring tier; the third-party platforms continue as a secondary layer.</li>
+</ul>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-05-03 &middot; Built for That Kilted Guy</div>
+  </footer>
+</article>
+
+</body>
+</html>
